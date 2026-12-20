@@ -1,0 +1,19 @@
+{
+  "name": "agriscan-backend",
+  "version": "1.0.0",
+  "description": "MongoDB backend database and REST API service for AgriScan application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongodb": "^6.8.0",
+    "mongoose": "^8.5.1",
+    "nodemailer": "^10.6.0"
+  }
+}
